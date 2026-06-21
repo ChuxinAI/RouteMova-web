@@ -8,6 +8,7 @@
 - Keep the public page localized for Simplified Chinese, Traditional Chinese, English, and Japanese; default to English when the visitor is outside the targeted regions.
 - The default download URL is region-aware and uses RouteMova's iOS app id: `https://apps.apple.com/{region}/app/6781229176`.
 - `NEXT_PUBLIC_APP_STORE_URL_TEMPLATE` can override the default download URL; use `{region}` as the region placeholder.
+- Vercel Web Analytics is enabled through `@vercel/analytics/next` in `app/layout.tsx`.
 
 ## Error Log
 - Apple public lookup for bundle id `com.routemova.app` returned no public App Store result during initial setup. The final iOS app id was later provided as `6781229176`, and the default URL now uses the fixed `/app/6781229176` format.
